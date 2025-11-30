@@ -1,0 +1,8 @@
+package Basic;
+// First Program in Java "Hello World"
+
+class FirstClass{
+    public static void main(String[] args) {
+        System.out.println("Hello World");
+    }
+}
